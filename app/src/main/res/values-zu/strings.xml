@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HustleBook</string>
+
+    <string name="settings">Izilungiso</string>
+    <string name="invite">Memezela</string>
+    <string name="this_month">Le nyangathi (%1$s)</string>
+    <string name="income">Imali engenayo</string>
+    <string name="expenses">Izindleko</string>
+    <string name="profit">Inzuzo</string>
+    <string name="add_by_voice">Ngeza ngomlomo</string>
+    <string name="scan_receipt">Skena irisidi</string>
+    <string name="add_manually">Ngeza ngesandla</string>
+    <string name="recent">Muva nje</string>
+    <string name="recurring">Ephindelela</string>
+    <string name="view_all">Buka konke</string>
+    <string name="no_entries_yet">Awekho okurekhodiwe 👋</string>
+    <string name="add_first_tip">Ngeza okokuqala — ngomlomo, skena noma ngesandla.</string>
+
+    <string name="add_entry">Ngeza okurekhodiwe</string>
+    <string name="edit_entry">Hlela okurekhodiwe</string>
+    <string name="confirm_save">Qinisekisa bese ugcina</string>
+    <string name="type">Uhlobo</string>
+    <string name="expense">Indleko</string>
+    <string name="amount">Inani</string>
+    <string name="description">Incazelo</string>
+    <string name="customer_optional">Ikhasimende / oxhumana naye (okuzikhethelayo)</string>
+    <string name="category">Isigaba</string>
+    <string name="repeat_monthly">Phinda nyanga zonke (ithempulethi)</string>
+    <string name="save">Gcina</string>
+    <string name="cancel">Khansela</string>
+
+    <string name="settings_title">Izilungiso</string>
+    <string name="theme">Itimu</string>
+    <string name="light">Kukhanya</string>
+    <string name="dark">Mnyama</string>
+    <string name="system">Isistimu</string>
+    <string name="currency">Imali</string>
+    <string name="country_tax">Izwe (intela)</string>
+    <string name="categories">Izigaba</string>
+    <string name="new_category">Isigaba esisha</string>
+    <string name="add">Ngeza</string>
+    <string name="backup_restore">Backup nokubuyisela</string>
+    <string name="backup_to_file">Backup kufayela</string>
+    <string name="restore_from_file">Buyisela kusukela kufayela</string>
+    <string name="restore_success">Kubuyiselwe ngempumelelo.</string>
+    <string name="restore_failed">Kuhlulekile.</string>
+    <string name="app_lock">Ukuvala uhlelo</string>
+    <string name="set_pin">Setha i-PIN (amadijithi ama-4)</string>
+    <string name="disable_pin">Khansela i-PIN</string>
+    <string name="share">Yabelana</string>
+    <string name="invite_hustler">Memezela i-hustler — yabelana nge-HustleBook</string>
+    <string name="back">Emuva</string>
+    <string name="language">Ulimi</string>
+
+    <string name="enter_pin">Faka i-PIN</string>
+    <string name="wrong_pin">I-PIN ayilungile</string>
+    <string name="clear">Sula</string>
+    <string name="enter_4_digit_pin">Faka i-PIN yamadijithi ama-4</string>
+    <string name="confirm_pin">Qinisekisa i-PIN</string>
+    <string name="pins_dont_match">Ama-PIN awafani</string>
+
+    <string name="recurring_templates">Amathempulethi aphindelelayo</string>
+    <string name="recurring_subtitle">Irenti, ukubhalisa… Chofoza \"Ngeza manje\" kule nyanga.</string>
+    <string name="no_recurring_yet">Awekho amathempulethi aphindelelayo.</string>
+    <string name="recurring_tip">Uma ungeza okurekhodiwe, khetha \"Phinda nyanga zonke\" ukuze ugcine ithempulethi lapha.</string>
+    <string name="add_now">Ngeza manje</string>
+    <string name="remove">Susa</string>
+
+    <string name="history">Umlando</string>
+    <string name="search">Sesha</string>
+
+    <string name="summary">Isifinyezo</string>
+    <string name="this_month_btn">Le nyanga</string>
+    <string name="last_month">Inyanga edlule</string>
+    <string name="export_csv">Khipha i-CSV</string>
+    <string name="export_pdf">Khipha i-PDF</string>
+    <string name="share_summary">Yabelana</string>
+    <string name="estimated_tax">Intela elinganiselwe</string>
+
+    <string name="country_za">iNingizimu Afrika</string>
+    <string name="country_ng">i-Nigeria</string>
+    <string name="country_ke">i-Kenya</string>
+    <string name="country_gh">i-Ghana</string>
+</resources>
